@@ -9,7 +9,11 @@
       <header class="animate-rise flex items-center justify-between gap-4 border-b border-white/10 pb-4">
         <div class="flex items-center gap-3">
           <div class="grid h-11 w-11 place-items-center rounded-2xl border border-amber-300/30 bg-white/5 shadow-lg shadow-amber-400/10">
-            <span class="text-lg font-semibold text-amber-300">🐝</span>
+            <img
+              src="/logo.png"
+              alt="Condomeia"
+              class="h-8 w-8"
+            />
           </div>
           <div>
             <p class="text-xs font-semibold uppercase tracking-[0.32em] text-amber-300/80">
