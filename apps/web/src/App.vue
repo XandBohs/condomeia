@@ -1,3 +1,7 @@
+<script setup>
+import WhatsAppCTA from './components/ui/WhatsAppCTA.vue'
+</script>
+
 <template>
   <main class="relative min-h-screen overflow-hidden px-4 py-6 text-slate-100 sm:px-6 lg:px-8">
     <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(245,185,39,0.18),_transparent_28%),radial-gradient(circle_at_20%_20%,_rgba(14,165,233,0.18),_transparent_24%),linear-gradient(180deg,_rgba(9,15,28,0.2),_rgba(9,15,28,0.9))]" />
@@ -243,4 +247,6 @@
       </section>
     </section>
   </main>
+
+  <WhatsAppCTA />
 </template>
